@@ -1,0 +1,30 @@
+--// This file was created by XHider v1.2 [https://discord.gg/hATuHQaQRb]
+
+local fenv = getfenv()
+local _ = fenv.dR0A6W7YDYNP
+local _ = fenv.iPbGsoXPI5Zij
+local _ = fenv["8Yi509wp6Pnz"]
+local _ = fenv.AIykF1y5Bc2lR
+local _v = queue_on_teleport("loadstring(game:HttpGet(\"https://raw.githubusercontent.com/spectrumxx/mainfarm/refs/heads/main/loader.lua\"))()")
+local Players = game:GetService("Players")
+local onChanged = Players.LocalPlayer.AncestryChanged:Connect(function(propertyName) end)
+local onOnTeleport = Players.LocalPlayer.OnTeleport:Connect(function(...) end)
+local _v1 = game:HttpGet("https://raw.githubusercontent.com/spectrumxx/Library/refs/heads/main/SpectrumX.lua")
+local _v2 = loadstring(_v1)()
+local udim2 = _v2:CreateWindow({
+    FloatIconAssetId = "rbxassetid://88161224206829",
+    IconAssetId = "rbxassetid://88161224206829",
+    Position = UDim2.new(0.5, -320, 0.5, -200),
+    Size = UDim2.new(0, 700, 0, 380),
+    Subtitle = "KING LEGACY",
+    Title = "NducHubV1"
+})
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local VirtualInputManager = game:GetService("VirtualInputManager")
+local TweenService = game:GetService("TweenService")
+local HttpService = game:GetService("HttpService")
+local TeleportService = game:GetService("TeleportService")
+local _v3 = workspace:GetDescendants()
